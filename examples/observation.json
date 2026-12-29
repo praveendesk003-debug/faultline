@@ -1,0 +1,11 @@
+{
+  "incident_id": "demo-cascade",
+  "source": "otel-normalizer",
+  "source_event_id": "trace-4f3c-span-8d2a",
+  "service": "catalog",
+  "kind": "error",
+  "occurred_at": "2026-01-01T12:00:00Z",
+  "value": 0.92,
+  "baseline": 0.02,
+  "sample_count": 20
+}
